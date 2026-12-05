@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20COLLABORATION-ff1e1e?style=for-the-badge&labelColor=0d1117" alt="Status" />
-  <img src="https://img.shields.io/badge/PLATFORM-ANDROID%20NATIVE-1a1a1a?style=for-the-badge&logo=android&logoColor=3ddc84&labelColor=0d1117" alt="Platform" />
+  <img src="https://img.shields.io/badge/PLATFORM-ANDROID%20NATIVE-ff1e1e?style=for-the-badge&logo=android&logoColor=white&labelColor=0d1117" alt="Platform" />
   <img src="https://komarev.com/ghpvc/?username=XAnouarSU&label=PROFILE%20VIEWS&color=ff1e1e&style=for-the-badge" alt="Profile views" />
 </p>
 
@@ -102,25 +102,25 @@
 ## Languages and Technologies
 
 <p align="center">
-  <a href="https://github.com/XAnouarSU"><img src="https://skillicons.dev/icons?i=cpp" width="72" alt="C++" title="C++" /></a>
-  <a href="https://github.com/XAnouarSU"><img src="https://skillicons.dev/icons?i=c" width="72" alt="C" title="C" /></a>
-  <a href="https://github.com/XAnouarSU"><img src="https://skillicons.dev/icons?i=python" width="72" alt="Python" title="Python" /></a>
-  <a href="https://github.com/XAnouarSU"><img src="https://skillicons.dev/icons?i=js" width="72" alt="JavaScript" title="JavaScript" /></a>
-  <a href="https://github.com/XAnouarSU"><img src="https://skillicons.dev/icons?i=ts" width="72" alt="TypeScript" title="TypeScript" /></a>
-  <a href="https://github.com/XAnouarSU"><img src="https://skillicons.dev/icons?i=java" width="72" alt="Java" title="Java" /></a>
-  <a href="https://github.com/XAnouarSU"><img src="https://skillicons.dev/icons?i=kotlin" width="72" alt="Kotlin" title="Kotlin" /></a>
-  <a href="https://github.com/XAnouarSU"><img src="https://skillicons.dev/icons?i=rust" width="72" alt="Rust" title="Rust" /></a>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/XAnouarSU"><img src="https://skillicons.dev/icons?i=html" width="72" alt="HTML5" title="HTML5" /></a>
-  <a href="https://github.com/XAnouarSU"><img src="https://skillicons.dev/icons?i=css" width="72" alt="CSS3" title="CSS3" /></a>
-  <a href="https://github.com/XAnouarSU"><img src="https://skillicons.dev/icons?i=bash" width="72" alt="Bash" title="Bash" /></a>
-  <a href="https://github.com/XAnouarSU"><img src="https://skillicons.dev/icons?i=linux" width="72" alt="Linux" title="Linux" /></a>
-  <a href="https://github.com/XAnouarSU"><img src="https://skillicons.dev/icons?i=android" width="72" alt="Android" title="Android" /></a>
-  <a href="https://github.com/XAnouarSU"><img src="https://skillicons.dev/icons?i=git" width="72" alt="Git" title="Git" /></a>
-  <a href="https://github.com/XAnouarSU"><img src="https://skillicons.dev/icons?i=github" width="72" alt="GitHub" title="GitHub" /></a>
-  <a href="https://github.com/XAnouarSU"><img src="https://skillicons.dev/icons?i=markdown" width="72" alt="Markdown" title="Markdown" /></a>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
 </p>
 
 ---
@@ -148,8 +148,8 @@
 ## GitHub Activity
 
 <p align="center">
-  <img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=XAnouarSU&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true&bg_color=0d1117&title_color=ff1e1e&icon_color=ff1e1e&text_color=c9d1d9" />
-  <img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=XAnouarSU&layout=compact&langs_count=8&hide_border=true&theme=github_dark&bg_color=0d1117&title_color=ff1e1e&text_color=c9d1d9" />
+  <img height="170" alt="GitHub Stats" src="https://xanouar-stats.vercel.app/api?username=XAnouarSU&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true&bg_color=0d1117&title_color=ff1e1e&icon_color=ff1e1e&text_color=c9d1d9" />
+  <img height="170" alt="Top Languages" src="https://xanouar-stats.vercel.app/api/top-langs/?username=XAnouarSU&layout=compact&langs_count=8&hide_border=true&theme=github_dark&bg_color=0d1117&title_color=ff1e1e&text_color=c9d1d9" />
 </p>
 
 <p align="center">
